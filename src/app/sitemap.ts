@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Privacy policy for the Checkers Master: Draughts game - linked from the
       // app's Settings screen and verified by Google Play / AdMob.
       url: `${SITE.url}/privacy/checkers-master`,
-      lastModified: new Date('2026-11-27'),
+      lastModified: new Date('2026-12-11'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
@@ -50,7 +50,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Terms of Service for the Checkers Master: Draughts game - linked from its
       // privacy policy and from Google Play's App content declaration.
       url: `${SITE.url}/terms/checkers-master`,
-      lastModified: new Date('2026-11-27'),
+      lastModified: new Date('2026-12-11'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      // Account deletion for the Checkers Master: Draughts game - the address
+      // given to Google Play as the "Delete account URL" in the Data safety form.
+      url: `${SITE.url}/delete-account/checkers-master`,
+      lastModified: new Date('2026-12-11'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
