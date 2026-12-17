@@ -39,14 +39,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     {
-      // Terms of Service for the Goldify Pro gold rate app - the URL given to
-      // Google Play's App content declaration (Trader status and Terms of Service).
-      url: `${SITE.url}/terms/goldify`,
-      lastModified: new Date('2026-12-17'),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
       // Privacy policy for the Calc441 scientific calculator app — linked from the
       // app's Settings screen and verified by Google Play / AdMob.
       url: `${SITE.url}/privacy/calc441`,
