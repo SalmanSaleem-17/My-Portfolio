@@ -5,7 +5,8 @@
 //
 // Each app has its own accent colour. `makeLegal(accent)` returns the full set of
 // building blocks in that colour; the default exports below are the orange set
-// (Sudoku Vault), and other apps export their own set beside it.
+// (Sudoku Vault), and other apps export their own set beside it (amber for
+// Checkers Master, purple for PrintBridge).
 //
 // Every class name is written out in full in the ACCENTS table: Tailwind only
 // generates the classes it can find as complete strings in the source.
@@ -51,6 +52,16 @@ const ACCENTS = {
     title: 'bg-linear-to-r from-amber-600 to-yellow-500 bg-clip-text text-transparent',
     summaryBox: 'mt-6 rounded-xl border border-amber-200/80 dark:border-amber-800/40 bg-amber-50 dark:bg-amber-950/30 p-5',
     summaryLabel: 'text-[13px] font-black uppercase tracking-[0.12em] text-amber-800 dark:text-amber-300 mb-2',
+  },
+  purple: {
+    tile: 'bg-linear-to-r from-purple-600 to-violet-600',
+    link: 'font-semibold text-purple-700 dark:text-purple-300 underline decoration-purple-300/60 dark:decoration-purple-500/40 underline-offset-2 hover:decoration-purple-500 transition-colors',
+    list: 'list-disc pl-5 space-y-2 marker:text-purple-500',
+    bar: 'h-1.5 bg-linear-to-r from-purple-600 via-violet-500 to-purple-400',
+    eyebrow: 'text-[11px] font-black uppercase tracking-[0.14em] text-purple-700 dark:text-purple-300 mb-2',
+    title: 'bg-linear-to-r from-purple-600 to-violet-500 bg-clip-text text-transparent',
+    summaryBox: 'mt-6 rounded-xl border border-purple-200/80 dark:border-purple-800/40 bg-purple-50 dark:bg-purple-950/30 p-5',
+    summaryLabel: 'text-[13px] font-black uppercase tracking-[0.12em] text-purple-800 dark:text-purple-300 mb-2',
   },
 } satisfies Record<string, Accent>
 
@@ -181,3 +192,6 @@ export const { Section, Term, A, B, LegalPage, LIST } = makeLegal(ACCENTS.orange
 
 // Amber: Checkers Master. Import `amber` and take the blocks from it.
 export const amber = makeLegal(ACCENTS.amber)
+
+// Purple: PrintBridge. Import `purple` and take the blocks from it.
+export const purple = makeLegal(ACCENTS.purple)

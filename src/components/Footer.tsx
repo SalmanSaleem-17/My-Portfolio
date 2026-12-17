@@ -39,6 +39,7 @@ const APPS = [
 
 const LEGAL = [
   { label: 'PrintBridge — Privacy Policy', href: '/privacy/printbridge' },
+  { label: 'PrintBridge — Terms of Service', href: '/terms/printbridge' },
   { label: 'Calc441 — Privacy Policy', href: '/privacy/calc441' },
   { label: 'Checkers Master — Privacy Policy', href: '/privacy/checkers-master' },
   { label: 'Checkers Master — Terms of Service', href: '/terms/checkers-master' },

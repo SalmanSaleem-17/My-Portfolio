@@ -26,7 +26,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Privacy policy for the PrintBridge Android app — must stay crawlable and
       // reachable: Google Play and AdMob both verify this URL.
       url: `${SITE.url}/privacy/printbridge`,
-      lastModified: new Date('2026-08-28'),
+      lastModified: new Date('2026-12-17'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      // Terms of Service for PrintBridge - linked from its privacy policy and from
+      // Google Play's App content declaration.
+      url: `${SITE.url}/terms/printbridge`,
+      lastModified: new Date('2026-12-17'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },
