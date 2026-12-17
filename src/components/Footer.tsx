@@ -41,6 +41,7 @@ const LEGAL = [
   { label: 'PrintBridge — Privacy Policy', href: '/privacy/printbridge' },
   { label: 'PrintBridge — Terms of Service', href: '/terms/printbridge' },
   { label: 'Calc441 — Privacy Policy', href: '/privacy/calc441' },
+  { label: 'Goldify Pro — Terms of Service', href: '/terms/goldify' },
   { label: 'Checkers Master — Privacy Policy', href: '/privacy/checkers-master' },
   { label: 'Checkers Master — Terms of Service', href: '/terms/checkers-master' },
   { label: 'Checkers Master — Delete Account', href: '/delete-account/checkers-master' },
