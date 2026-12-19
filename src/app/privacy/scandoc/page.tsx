@@ -432,6 +432,10 @@ export default function ScanDocPrivacyPage() {
               <A href={`mailto:${CONTACT}`}>{CONTACT}</A>
             </p>
             <p>
+              The rules for using the app are in the{' '}
+              <A href="/terms/scandoc">{APP} Terms of Service</A>.
+            </p>
+            <p>
               Developer: {SITE.legalName} · {SITE.location.city}, {SITE.location.region},{' '}
               {SITE.location.country} · <A href={SITE.url}>salmansaleem.dev</A>
             </p>

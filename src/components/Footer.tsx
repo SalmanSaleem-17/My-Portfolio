@@ -45,6 +45,7 @@ const LEGAL = [
   { label: 'Checkers Master — Terms of Service', href: '/terms/checkers-master' },
   { label: 'Checkers Master — Delete Account', href: '/delete-account/checkers-master' },
   { label: 'ScanDoc — Privacy Policy', href: '/privacy/scandoc' },
+  { label: 'ScanDoc — Terms of Service', href: '/terms/scandoc' },
   { label: 'Sudoku Vault — Privacy Policy', href: '/privacy/sudoku-studio' },
   { label: 'Sudoku Vault — Terms of Service', href: '/terms/sudoku-studio' },
 ]
