@@ -47,6 +47,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.3,
     },
     {
+      // Terms of Service for Calc441 - linked from its privacy policy and from
+      // Google Play's App content declaration.
+      url: `${SITE.url}/terms/calc441`,
+      lastModified: new Date('2026-12-20'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
       // Privacy policy for the Checkers Master: Draughts game - linked from the
       // app's Settings screen and verified by Google Play / AdMob.
       url: `${SITE.url}/privacy/checkers-master`,

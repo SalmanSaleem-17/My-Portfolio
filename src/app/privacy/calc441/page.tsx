@@ -419,6 +419,16 @@ export default function Calc441PrivacyPage() {
               <A href={`mailto:${CONTACT}`}>{CONTACT}</A>
             </p>
             <p>
+              The rules for using the app are in the{' '}
+              <a
+                href="/terms/calc441"
+                className="font-semibold text-blue-700 dark:text-sky-300 underline decoration-blue-300/60 dark:decoration-sky-500/40 underline-offset-2 hover:decoration-blue-500 transition-colors"
+              >
+                {APP} Terms of Service
+              </a>
+              .
+            </p>
+            <p>
               Developer: {SITE.legalName} · {SITE.location.city}, {SITE.location.region},{' '}
               {SITE.location.country} · <A href={SITE.url}>salmansaleem.dev</A>
             </p>

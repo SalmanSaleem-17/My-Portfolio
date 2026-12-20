@@ -6,7 +6,7 @@
 // Each app has its own accent colour. `makeLegal(accent)` returns the full set of
 // building blocks in that colour; the default exports below are the orange set
 // (Sudoku Vault), and other apps export their own set beside it (amber for
-// Checkers Master, purple for PrintBridge).
+// Checkers Master, purple for PrintBridge, blue for Calc441).
 //
 // Every class name is written out in full in the ACCENTS table: Tailwind only
 // generates the classes it can find as complete strings in the source.
@@ -62,6 +62,16 @@ const ACCENTS = {
     title: 'bg-linear-to-r from-purple-600 to-violet-500 bg-clip-text text-transparent',
     summaryBox: 'mt-6 rounded-xl border border-purple-200/80 dark:border-purple-800/40 bg-purple-50 dark:bg-purple-950/30 p-5',
     summaryLabel: 'text-[13px] font-black uppercase tracking-[0.12em] text-purple-800 dark:text-purple-300 mb-2',
+  },
+  blue: {
+    tile: 'bg-linear-to-r from-blue-600 to-sky-500',
+    link: 'font-semibold text-blue-700 dark:text-sky-300 underline decoration-blue-300/60 dark:decoration-sky-500/40 underline-offset-2 hover:decoration-blue-500 transition-colors',
+    list: 'list-disc pl-5 space-y-2 marker:text-blue-500',
+    bar: 'h-1.5 bg-linear-to-r from-blue-600 via-sky-500 to-blue-400',
+    eyebrow: 'text-[11px] font-black uppercase tracking-[0.14em] text-blue-700 dark:text-sky-300 mb-2',
+    title: 'bg-linear-to-r from-blue-600 to-sky-500 bg-clip-text text-transparent',
+    summaryBox: 'mt-6 rounded-xl border border-blue-200/80 dark:border-sky-800/40 bg-blue-50 dark:bg-sky-950/30 p-5',
+    summaryLabel: 'text-[13px] font-black uppercase tracking-[0.12em] text-blue-800 dark:text-sky-300 mb-2',
   },
 } satisfies Record<string, Accent>
 
@@ -195,3 +205,6 @@ export const amber = makeLegal(ACCENTS.amber)
 
 // Purple: PrintBridge. Import `purple` and take the blocks from it.
 export const purple = makeLegal(ACCENTS.purple)
+
+// Blue: Calc441 (matches its privacy policy). Import `blue` and take the blocks from it.
+export const blue = makeLegal(ACCENTS.blue)
